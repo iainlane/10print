@@ -65,7 +65,7 @@ export default defineConfig({
   },
   plugins: [embeddableShimsPlugin()],
   build: {
-    rollupOptions: {
+    rolldownOptions: {
       input: {
         "background-body": path.resolve(
           import.meta.dirname,

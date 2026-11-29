@@ -9,5 +9,11 @@ export default {
         ignoreAtRules: ["apply"],
       },
     ],
+    "at-rule-prelude-no-invalid": [
+      true,
+      {
+        ignoreAtRules: ["media", "apply"],
+      },
+    ],
   },
 };

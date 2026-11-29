@@ -17,7 +17,7 @@ export default defineConfig({
   environments: {
     client: {
       build: {
-        rollupOptions: {
+        rolldownOptions: {
           input: {
             demo: path.resolve(import.meta.dirname, "demo.html"),
             main: path.resolve(import.meta.dirname, "index.html"),
