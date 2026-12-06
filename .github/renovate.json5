@@ -1,5 +1,5 @@
 {
-	$schema: 'https://docs.renovatebot.com/renovate-schema.json',
+	$schema: "https://docs.renovatebot.com/renovate-schema.json",
 
 	// The org-wide configuration from underwhelmingperformance/.github is
 	// applied as self-hosted defaults to every repository by the central
@@ -16,7 +16,7 @@
 	// 'before 2am' rather than 'before 2am every day': Renovate's config
 	// migration strips the redundant 'every day' (#750), and restoring it
 	// would just invite the migration PR again.
-	schedule: ['before 2am'],
+	schedule: ["before 2am"],
 
 	packageRules: [
 		{
@@ -24,7 +24,7 @@
 			// groups can be empty (when the other monorepo siblings are already
 			// pinned) and the pin update silently disappears with them. Forcing a
 			// null groupName makes Renovate raise pin updates as standalone PRs.
-			matchUpdateTypes: ['pin'],
+			matchUpdateTypes: ["pin"],
 			groupName: null,
 			groupSlug: null,
 		},
@@ -42,8 +42,8 @@
 	// present when the task runs. The central workflow permits the script
 	// through its `allowedCommands`.
 	postUpgradeTasks: {
-		commands: ['bash .github/renovate-post-upgrade.bash'],
-		fileFilters: ['**'],
-		executionMode: 'branch',
+		commands: ["bash .github/renovate-post-upgrade.bash"],
+		fileFilters: ["**"],
+		executionMode: "branch",
 	},
 }
