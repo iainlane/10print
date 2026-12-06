@@ -33,11 +33,13 @@
 	// wrangler 4.168.0 to 4.170.0 bump moved workerd 1.20261123.1 to
 	// 1.20261129.1 and the checked-in types went stale. Regenerate the
 	// types once per branch, after all updates, so the branch always lands
-	// with types matching the bumped wrangler. `pnpm types:wrangler` is a
-	// bare pnpm script, which the central workflow permits through its
-	// `allowedCommands`.
+	// with types matching the bumped wrangler. The script installs the
+	// locked dependencies first: Renovate only refreshes the lockfile
+	// (`pnpm install --lockfile-only`), so the `wrangler` binary is not
+	// present when the task runs. The central workflow permits the script
+	// through its `allowedCommands`.
 	postUpgradeTasks: {
-		commands: ['pnpm types:wrangler'],
+		commands: ['bash .github/renovate-post-upgrade.bash'],
 		fileFilters: ['**'],
 		executionMode: 'branch',
 	},
