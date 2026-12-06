@@ -52,7 +52,7 @@
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-simple-import-sort": "14.0.0",
     "globals": "17.14.0",
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "prettier": "3.10.1",
     "prettier-plugin-tailwindcss": "0.8.1",
     "stylelint": "17.16.0",
