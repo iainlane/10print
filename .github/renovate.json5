@@ -1,46 +1,16 @@
 {
-	$schema: 'https://docs.renovatebot.com/renovate-schema.json',
-
-	// The org-wide configuration from underwhelmingperformance/.github is
-	// applied as self-hosted defaults to every repository by the central
-	// Renovate workflow there, and this file is merged on top of it. Only
-	// 10print-specific additions belong here. The repo-specific Renovate
-	// workflow and config this replaces (.github/workflows/renovate.yml and
-	// .github/renovate-config.json5) were removed when 10print moved to the
-	// central run. This file uses the standard name so the central run
-	// discovers it; the old name was only picked up because the local
-	// workflow passed it explicitly as its configurationFile.
-
-	// Renovate only opens update PRs before 2am (UTC). Kept from the local
-	// config: the central config sets no schedule of its own.
-	schedule: ['before 2am every day'],
-
+	$schema: "https://docs.renovatebot.com/renovate-schema.json",
+	schedule: ["before 2am"],
 	packageRules: [
 		{
-			// Don't fold pin updates into the monorepo/non-major groups - those
-			// groups can be empty (when the other monorepo siblings are already
-			// pinned) and the pin update silently disappears with them. Forcing a
-			// null groupName makes Renovate raise pin updates as standalone PRs.
-			matchUpdateTypes: ['pin'],
+			matchUpdateTypes: ["pin"],
 			groupName: null,
 			groupSlug: null,
 		},
 	],
-
-	// A wrangler bump changes the generated worker-configuration.d.ts, and
-	// CI runs `wrangler types --check` against it, so a bump alone leaves
-	// the branch failing its own checks. That is what happened to #746: the
-	// wrangler 4.168.0 to 4.170.0 bump moved workerd 1.20261123.1 to
-	// 1.20261129.1 and the checked-in types went stale. Regenerate the
-	// types once per branch, after all updates, so the branch always lands
-	// with types matching the bumped wrangler. The script installs the
-	// locked dependencies first: Renovate only refreshes the lockfile
-	// (`pnpm install --lockfile-only`), so the `wrangler` binary is not
-	// present when the task runs. The central workflow permits the script
-	// through its `allowedCommands`.
 	postUpgradeTasks: {
-		commands: ['bash .github/renovate-post-upgrade.bash'],
-		fileFilters: ['**'],
-		executionMode: 'branch',
+		commands: ["bash .github/renovate-post-upgrade.bash"],
+		fileFilters: ["**"],
+		executionMode: "branch",
 	},
 }
