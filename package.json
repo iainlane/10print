@@ -32,14 +32,14 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.70.2",
+    "@cloudflare/vite-plugin": "1.72.2",
     "@eslint/js": "10.0.1",
     "@shikijs/types": "4.6.1",
     "@stylistic/eslint-plugin": "5.10.0",
     "@tailwindcss/typography": "0.5.20",
     "@types/jsdom": "30.0.0",
     "@types/lodash.debounce": "4.0.9",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@types/seedrandom": "3.0.8",
@@ -58,16 +58,16 @@
     "stylelint": "17.16.0",
     "stylelint-config-standard": "40.0.0",
     "stylelint-config-tailwindcss": "1.0.1",
-    "syncpack": "15.3.5",
+    "syncpack": "15.5.0",
     "typescript-eslint": "8.74.0",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vitest": "4.1.12",
     "vitest-browser-react": "2.3.0",
     "vitest-mock-extended": "5.1.1",
-    "wrangler": "4.170.0"
+    "wrangler": "4.173.1"
   },
   "engines": {
-    "node": "24.23.0"
+    "node": "24.24.0"
   },
   "overrides": {
     "is-interactive": "npm:@socketregistry/is-interactive@^1",
@@ -79,7 +79,7 @@
   },
   "main": "src/index.html",
   "name": "10print",
-  "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96",
+  "packageManager": "pnpm@11.29.1+sha512.c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73",
   "scripts": {
     "build": "vite build && vite build --config vite.config.embeddable.ts",
     "deploy": "pnpm run build && wrangler deploy",
