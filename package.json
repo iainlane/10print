@@ -32,7 +32,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.2",
+    "@cloudflare/vite-plugin": "1.72.3",
     "@eslint/js": "10.0.1",
     "@shikijs/types": "4.6.1",
     "@stylistic/eslint-plugin": "5.10.0",
@@ -58,13 +58,13 @@
     "stylelint": "17.16.0",
     "stylelint-config-standard": "40.0.0",
     "stylelint-config-tailwindcss": "1.0.1",
-    "syncpack": "15.5.0",
+    "syncpack": "15.6.0",
     "typescript-eslint": "8.74.0",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vitest": "4.1.12",
     "vitest-browser-react": "2.3.0",
     "vitest-mock-extended": "5.1.1",
-    "wrangler": "4.173.1"
+    "wrangler": "4.176.0"
   },
   "engines": {
     "node": "24.24.0"
