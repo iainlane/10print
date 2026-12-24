@@ -16,7 +16,7 @@ static/background-generator.js
 
 # deps
 node_modules/
-.wrangler
+.cloudflare/
 
 # env
 .env

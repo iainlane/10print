@@ -36,9 +36,6 @@ jobs:
       - name: Install Playwright browsers
         run: pnpm exec playwright install --with-deps --only-shell
 
-      - name: Check generated types are up to date
-        run: pnpm wrangler types worker-configuration.d.ts --check
-
       - name: Lint code
         run: pnpm run lint
 

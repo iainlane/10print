@@ -64,12 +64,6 @@ export default [
     },
   },
   {
-    ignores: [
-      ".wrangler/",
-      "dist/",
-      "node_modules/",
-      "src/*/coverage/",
-      "worker-configuration.d.ts",
-    ],
+    ignores: [".cloudflare/", "dist/", "node_modules/", "src/*/coverage/"],
   },
 ];
