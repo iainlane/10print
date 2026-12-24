@@ -81,7 +81,10 @@ export default defineConfig({
         minifyInternalExports: false,
       },
     },
-    outDir: "dist/client",
+    // The Cloudflare Vite plugin writes the client assets into the Build
+    // Output directory, so the embeddable bundles, shims and `_headers`
+    // must land alongside them to be deployed as static assets.
+    outDir: ".cloudflare/output/v1/workers/default/assets",
     emptyOutDir: false,
     sourcemap: true,
   },

@@ -104,15 +104,20 @@ _See <./package.json> for canonical dependency requirements._
 
 ## Deployment
 
-The project is configured for Cloudflare Workers with static assets:
+The project is configured for Cloudflare Workers with static assets. Worker
+configuration lives in `cloudflare.config.ts`, and deployment uses the
+Cloudflare CLI (`cf`):
 
 ```bash
 pnpm run deploy
 ```
 
 If you use Cloudflare Workers Builds, enable non-production branch builds to get
-preview deployments for pull requests/branches, and keep `preview_urls` enabled
-in `wrangler.jsonc`.
+preview deployments for pull requests/branches, and keep `previewUrls` enabled
+in `cloudflare.config.ts`. Workers Builds commands are configured in the
+Cloudflare dashboard, not in this repository: set the build command to
+`pnpm run build`, the deploy command to `pnpm exec cf deploy --prebuilt`, and
+the preview command to `pnpm exec cf previews deploy --prebuilt`.
 
 ## Technology
 

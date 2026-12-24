@@ -6,5 +6,8 @@ allowBuilds:
 ignoredBuiltDependencies:
   - '@tailwindcss/oxide'
 
+minimumReleaseAgeExclude:
+  - cf@1.4.0
+
 onlyBuiltDependencies:
   - csstree
