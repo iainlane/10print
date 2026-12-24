@@ -86,7 +86,7 @@
     "deploy:preview": "pnpm run build && cf previews deploy --prebuilt",
     "dev": "vite dev",
     "preview": "vite preview",
-    "lint": "pnpm lint:eslint && pnpm lint:stylelint",
+    "lint": "pnpm run types && pnpm lint:eslint && pnpm lint:stylelint",
     "lint:eslint": "eslint .",
     "lint:stylelint": "stylelint \"**/*.{css,scss}\"",
     "test": "vitest run",
